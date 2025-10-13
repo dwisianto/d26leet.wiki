@@ -1,5 +1,5 @@
-- [lc75](https://leetcode.com/studyplan/leetcode-75/)
-- NeetCode
+- LeetCode [lc75](https://leetcode.com/studyplan/leetcode-75/)
+- NeetCode [CoreSkill](https://neetcode.io/practice?tab=coreSkills)
   - array-hashing
     - stack
     - two-pointers
