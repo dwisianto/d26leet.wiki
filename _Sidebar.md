@@ -12,4 +12,4 @@
     - [lst_1](https://www.youtube.com/watch?v=M4lR_Va97cQ&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=1)
     - [06 Why Is System Design Interview Important? ](https://www.youtube.com/watch?v=EyMRZpgJUuc&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=6)
     - [07 System Design Interview: A Step-By-Step Guide ](https://www.youtube.com/watch?v=EyMRZpgJUuc&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=7)
-    - 
+    - [13 ](https://www.youtube.com/watch?v=o-k7h2G3Gco&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=13)
