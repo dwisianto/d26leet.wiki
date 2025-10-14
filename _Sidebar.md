@@ -13,6 +13,7 @@
     - RESTAPI vs GraphQL
   - [ByteByteGo](https://www.youtube.com/@ByteByteGo/videos)
     - [bbg](https://www.youtube.com/watch?v=i7twT3x5yv8)
+    - [14](https://www.youtube.com/watch?v=wAMc7NyL4tQ&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=14)
     - [lst_1](https://www.youtube.com/watch?v=M4lR_Va97cQ&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=1)
     - [06 Why Is System Design Interview Important? ](https://www.youtube.com/watch?v=EyMRZpgJUuc&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=6)
     - [07 System Design Interview: A Step-By-Step Guide ](https://www.youtube.com/watch?v=EyMRZpgJUuc&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=7)
