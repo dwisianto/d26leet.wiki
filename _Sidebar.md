@@ -9,4 +9,5 @@
 - SystemDesign
   - [ByteByteGo](https://www.youtube.com/@ByteByteGo/videos)
     - [bbg](https://www.youtube.com/watch?v=i7twT3x5yv8)
+    - [lst_1](https://www.youtube.com/watch?v=M4lR_Va97cQ&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=1)
 
