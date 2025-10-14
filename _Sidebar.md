@@ -10,4 +10,5 @@
   - [ByteByteGo](https://www.youtube.com/@ByteByteGo/videos)
     - [bbg](https://www.youtube.com/watch?v=i7twT3x5yv8)
     - [lst_1](https://www.youtube.com/watch?v=M4lR_Va97cQ&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=1)
+    - [sd06_why_sys_design](https://www.youtube.com/watch?v=EyMRZpgJUuc&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=6)
 
