@@ -6,3 +6,5 @@
       - sliding-windows
       - linked-list
       - binary-search
+- SystemDesign
+  - [ByteByteGo](https://www.youtube.com/@ByteByteGo/videos)
