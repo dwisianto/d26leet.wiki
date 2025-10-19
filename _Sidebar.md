@@ -1,5 +1,5 @@
 - LeetCode [lc75](https://leetcode.com/studyplan/leetcode-75/)
-  - [hashmap](lc75-hashmap-hashset)
+  - [hashmap](lc75-hashtable-hashmap-hashset)
 - NeetCode [CoreSkill](https://neetcode.io/practice?tab=coreSkills)
   - array-hashing
     - stack
