@@ -1,4 +1,5 @@
-- LeetCode [lc75](https://leetcode.com/studyplan/leetcode-75/)
+- LeetCode [lc75](https://leetcode.com/studyplan/leetcode-75/) 
+  - [lc75youtuber](lc75-youtuber)
   - [hashmap](lc75-hashtable-hashmap-hashset)
 - NeetCode [CoreSkill](https://neetcode.io/practice?tab=coreSkills)
   - array-hashing
