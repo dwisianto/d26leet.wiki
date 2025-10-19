@@ -6,6 +6,8 @@ Welcome to the d26leet wiki!
 - Hash Map / Set
   - [find-the-difference-of-two-arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/description/?envType=study-plan-v2&envId=leetcode-75)
   - [unique-number-of-occurrences](https://leetcode.com/problems/unique-number-of-occurrences/description/?envType=study-plan-v2&envId=leetcode-75)
+  - [1657m-determine-if-two-strings-are-close](https://leetcode.com/problems/determine-if-two-strings-are-close/description/?envType=study-plan-v2&envId=leetcode-75)
+  - [equal-row-and-column-pairs](https://leetcode.com/problems/equal-row-and-column-pairs/description/?envType=study-plan-v2&envId=leetcode-75)
 - Tree
   - Binary Search Tree
     - [700-search-in-a-binary-search-tree](https://leetcode.com/problems/search-in-a-binary-search-tree/description/) - [lc75-BinarySearchTree---search](https://leetcode.com/problems/search-in-a-binary-search-tree/description/?envType=study-plan-v2&envId=leetcode-75) - [700-solution-youtube_a](https://www.youtube.com/watch?v=VKkbggYPyEI)
