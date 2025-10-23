@@ -12,7 +12,7 @@ Welcome to the d26leet wiki!
 ### Stack
 
 - [2390m-removing-stars-from-a-string](https://leetcode.com/problems/removing-stars-from-a-string/description/?envType=study-plan-v2&envId=leetcode-75)- [issue15](https://github.com/dwisianto/d26leet/issues/15)
-- [735m-asteroid-collision](https://leetcode.com/problems/asteroid-collision/description/?envType=study-plan-v2&envId=leetcode-75) - [issue14](https://github.com/dwisianto/d26leet/issues/16)
+- [735m-asteroid-collision](https://leetcode.com/problems/asteroid-collision/description/?envType=study-plan-v2&envId=leetcode-75) - [issue16](https://github.com/dwisianto/d26leet/issues/16)
 - [394m-decode-string](https://leetcode.com/problems/decode-string/description/?envType=study-plan-v2&envId=leetcode-75) - [issue17](https://github.com/dwisianto/d26leet/issues/17)
 
 ### Queue
